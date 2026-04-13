@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Victoria Real Estate Co | Premium Properties</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        black: '#0a0a0a',
+                        charcoal: '#151515',
+                        charcoallight: '#1c1c1c',
+                        tan: '#dfd7ca',
+                        white: '#ffffff',
+                    },
+                    fontFamily: {
+                        oswald: ['Oswald', 'sans-serif'],
+                        montserrat: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Smooth scrolling */
+        html { scroll-behavior: smooth; }
+        
+        /* Grayscale to color transition utilities */
+        .img-hover-color {
+            filter: grayscale(100%);
+            transition: filter 0.5s ease;
+        }
+        .img-hover-color:hover, .group:hover .img-hover-color {
+            filter: grayscale(0%);
+        }
+    </style>
+</head>
+<body class="font-montserrat text-white bg-black selection:bg-tan selection:text-black">
+
+    <!-- Sticky Navbar -->
+    <nav class="fixed w-full z-50 top-0 transition-all duration-300 bg-black/90 backdrop-blur-md border-b border-white/5" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-24">
+                <!-- Logo -->
+                <div class="font-oswald font-bold text-2xl md:text-3xl tracking-[0.15em] text-white uppercase flex flex-col leading-none cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <span>VICTORIA</span>
+                    <span class="text-[0.35em] tracking-[0.4em] text-tan mt-1">REAL ESTATE CO</span>
+                </div>
+                
+                <!-- Menu Button -->
+                <button class="text-white hover:text-tan transition-colors flex items-center gap-3">
+                    <span class="hidden md:block font-oswald font-bold text-xs uppercase tracking-widest">Menu</span>
+                    <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-32 min-h-screen flex items-center justify-center text-center">
+        <!-- Background Image with Dark Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2832&auto=format&fit=crop" alt="Luxury interior" class="w-full h-full object-cover grayscale opacity-50" />
+            <div class="absolute inset-0 bg-gradient-to-b from-black/90 via-black/60 to-black"></div>
+        </div>
+
+        <div class="relative z-10 max-w-4xl mx-auto px-4 mt-16">
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-oswald font-bold text-white uppercase tracking-widest mb-6 leading-none">
+                Victoria Real Estate Co
+            </h1>
+            <p class="text-[10px] md:text-xs font-montserrat font-light text-gray-300 max-w-2xl mx-auto mb-12 uppercase tracking-[0.25em] leading-loose">
+                An independently owned and operated boutique real estate agency dedicated to exceptional service and extraordinary results across Victoria.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-6">
+                <a href="#about" class="bg-tan text-black font-oswald font-bold text-xs tracking-widest uppercase py-4 px-12 hover:bg-white transition-colors w-full sm:w-auto">About Us</a>
+                <a href="#contact" class="bg-transparent border border-white text-white hover:bg-white hover:text-black font-oswald font-bold text-xs tracking-widest uppercase py-4 px-12 transition-colors w-full sm:w-auto flex justify-center items-center">
+                    Get In Touch <span class="ml-2">&rarr;</span>
+                </a>
+            </div>
+            
+            <!-- Scroll Indicator -->
+            <div class="absolute -bottom-32 left-1/2 transform -translate-x-1/2 animate-bounce cursor-pointer" onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})">
+                 <svg class="w-6 h-6 text-white/30 hover:text-tan transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section 1: Ethical Service -->
+    <section class="py-32 bg-black" id="about">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            
+            <!-- Overlapping Image Collage -->
+            <div class="relative h-[400px] md:h-[500px]">
+                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=800" class="absolute top-0 left-0 w-4/5 h-[300px] md:h-[400px] object-cover img-hover-color" alt="Exterior architecture">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=600" class="absolute bottom-0 right-0 w-3/5 h-[200px] md:h-[300px] object-cover border-[12px] border-black img-hover-color z-10" alt="Home interior detail">
+            </div>
+            
+            <!-- Text Content -->
+            <div class="pl-0 lg:pl-10">
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-oswald font-bold uppercase tracking-widest leading-[1.1] mb-8 text-white">Ethical Service.<br>Extraordinary Result.</h2>
+                <p class="font-montserrat font-light text-xs md:text-sm text-gray-400 mb-8 leading-loose tracking-[0.1em]">
+                    We are dedicated to providing a personalized, premium service to every client. Our deep local knowledge and commitment to excellence ensures your property journey is seamless and successful from listing to settlement.
+                </p>
+                <p class="font-montserrat font-light text-xs md:text-sm text-gray-400 mb-10 leading-loose tracking-[0.1em]">
+                    Whether you are buying, selling, or investing, Victoria Real Estate Co provides the specialized attention required to elevate your real estate experience.
+                </p>
+                <a href="#contact" class="bg-tan text-black font-oswald font-bold text-xs tracking-widest uppercase py-4 px-12 hover:bg-white transition-colors inline-block">Free Appraisal</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Partnered Up -->
+    <section class="py-32 bg-charcoal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            
+            <!-- Text Content -->
+            <div class="order-2 lg:order-1 pr-0 lg:pr-10">
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-oswald font-bold uppercase tracking-widest leading-[1.1] mb-6 text-white">We've Partnered Up For The Better!</h2>
+                <p class="font-montserrat font-bold text-[10px] text-tan mb-8 tracking-[0.2em] uppercase">Victoria Real Estate Co & Premium Lifestyles</p>
+                <p class="font-montserrat font-light text-xs md:text-sm text-gray-400 mb-8 leading-loose tracking-[0.1em]">
+                    We have aligned our brand with leading luxury lifestyle partners to bring our clients unparalleled access to off-market opportunities and premium buyers across the state.
+                </p>
+                <ul class="font-montserrat font-light text-xs md:text-sm text-gray-400 mb-10 space-y-4 tracking-[0.1em]">
+                    <li class="flex items-start"><span class="text-tan mr-4 font-bold">&bull;</span> Access to exclusive buyer databases and networks</li>
+                    <li class="flex items-start"><span class="text-tan mr-4 font-bold">&bull;</span> Premium marketing packages standard for all listings</li>
+                    <li class="flex items-start"><span class="text-tan mr-4 font-bold">&bull;</span> Dedicated client concierge service through settlement</li>
+                </ul>
+                <a href="#contact" class="bg-tan text-black font-oswald font-bold text-xs tracking-widest uppercase py-4 px-12 hover:bg-white transition-colors inline-block">Meet The Team</a>
+            </div>
+            
+            <!-- Overlapping Image Collage Right -->
+            <div class="relative h-[400px] md:h-[500px] order-1 lg:order-2">
+                <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=800" class="absolute top-0 right-0 w-4/5 h-[300px] md:h-[400px] object-cover img-hover-color" alt="Coastal lifestyle">
+                <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?q=80&w=600" class="absolute bottom-0 left-0 w-3/5 h-[200px] md:h-[300px] object-cover border-[12px] border-charcoal img-hover-color z-10" alt="Family living">
+                
+                <!-- Circular Badge -->
+                <div class="absolute bottom-8 right-8 md:right-16 w-24 h-24 border border-white/50 rounded-full flex items-center justify-center -rotate-12 z-20 backdrop-blur-sm bg-black/20">
+                    <span class="font-oswald text-[10px] text-white uppercase tracking-[0.2em] text-center leading-tight">Premium<br>Partner<br>2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Latest Properties Grid -->
+    <section class="py-32 bg-tan text-black" id="listings">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-oswald font-bold uppercase tracking-widest mb-10">Latest Properties On The Market</h2>
+                
+                <!-- Simple Tabs -->
+                <div class="flex justify-center items-center space-x-8">
+                    <button class="font-oswald font-bold text-xs tracking-widest uppercase bg-black text-white py-3 px-10">For Sale</button>
+                    <div class="h-6 w-px bg-black/20"></div>
+                    <button class="font-oswald font-bold text-xs tracking-widest uppercase text-black/50 hover:text-black py-3 px-10 transition-colors">For Rent</button>
+                </div>
+            </div>
+            
+            <!-- Cards Grid -->
+            <div id="listingsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Injected via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Get Started Icons -->
+    <section class="py-32 bg-charcoallight relative overflow-hidden">
+        <!-- Subtle background texture -->
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2832&auto=format&fit=crop')] opacity-5 bg-cover bg-center grayscale mix-blend-overlay"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-24">
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-oswald font-bold uppercase tracking-widest mb-6 text-white">Get Started Today</h2>
+                <p class="font-montserrat font-light text-[10px] md:text-xs text-gray-400 max-w-2xl mx-auto uppercase tracking-[0.2em] leading-loose">
+                    With Victoria Real Estate Co, you are not just getting an agent, you are gaining a partner dedicated to your property goals.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8 text-left">
+                <!-- Feature 1 -->
+                <div>
+                    <svg class="w-10 h-10 text-tan mb-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                    <h3 class="font-oswald font-bold text-lg lg:text-xl uppercase tracking-widest mb-4 text-white">Market Conditions &<br>Property Assessment</h3>
+                    <p class="font-montserrat font-light text-[11px] text-gray-400 leading-loose tracking-wider">Detailed analysis of current market trends and comprehensive valuation of your property to ensure maximum return.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div>
+                    <svg class="w-10 h-10 text-tan mb-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    <h3 class="font-oswald font-bold text-lg lg:text-xl uppercase tracking-widest mb-4 text-white">Local Area Insights &<br>Demographics</h3>
+                    <p class="font-montserrat font-light text-[11px] text-gray-400 leading-loose tracking-wider">We have our finger on the pulse. We understand the buyers in your area and how to target them effectively.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div>
+                    <svg class="w-10 h-10 text-tan mb-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                    <h3 class="font-oswald font-bold text-lg lg:text-xl uppercase tracking-widest mb-4 text-white">Expert Marketing &<br>Negotiation Advice</h3>
+                    <p class="font-montserrat font-light text-[11px] text-gray-400 leading-loose tracking-wider">Bespoke styling, professional copy, and strategic digital campaigns paired with elite negotiation skills.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div>
+                    <svg class="w-10 h-10 text-tan mb-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                    <h3 class="font-oswald font-bold text-lg lg:text-xl uppercase tracking-widest mb-4 text-white">A Tailored &<br>Comprehensive Report</h3>
+                    <p class="font-montserrat font-light text-[11px] text-gray-400 leading-loose tracking-wider">Receive a complete breakdown of comparable sales, estimated value, and a step-by-step strategy for your sale.</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-24">
+                <a href="#contact" class="bg-tan text-black font-oswald font-bold text-xs tracking-widest uppercase py-4 px-12 hover:bg-white transition-colors inline-block">Book A Free Appraisal</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Pre-Footer Links -->
+    <section class="py-24 bg-tan text-black border-b border-black/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 text-left">
+            
+            <!-- Link Block 1 -->
+            <div>
+                 <svg class="w-8 h-8 mb-6 text-black/40" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                 <h4 class="font-oswald font-bold text-lg uppercase tracking-widest mb-4">About Us</h4>
+                 <p class="font-montserrat text-[11px] leading-loose text-black/70 mb-4 pr-4">Learn why we are the top leading agency across the state. Exceptional service leads to outstanding results.</p>
+                 <a href="#" class="font-oswald font-bold text-[10px] uppercase tracking-widest mt-2 flex items-center hover:text-black/60 transition-colors">Learn More <svg class="w-3 h-3 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></a>
+            </div>
+            
+            <!-- Link Block 2 -->
+            <div>
+                 <svg class="w-8 h-8 mb-6 text-black/40" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                 <h4 class="font-oswald font-bold text-lg uppercase tracking-widest mb-4">Buy, Sell, Rent</h4>
+                 <p class="font-montserrat text-[11px] leading-loose text-black/70 mb-4 pr-4">Explore our comprehensive guides to navigating the property market whether you are a buyer, seller, or landlord.</p>
+                 <a href="#" class="font-oswald font-bold text-[10px] uppercase tracking-widest mt-2 flex items-center hover:text-black/60 transition-colors">Read More <svg class="w-3 h-3 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></a>
+            </div>
+
+            <!-- Link Block 3 -->
+            <div>
+                 <svg class="w-8 h-8 mb-6 text-black/40" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                 <h4 class="font-oswald font-bold text-lg uppercase tracking-widest mb-4">Free Market Appraisal</h4>
+                 <p class="font-montserrat text-[11px] leading-loose text-black/70 mb-4 pr-4">Get an accurate, no-obligation assessment of your property's current value in today's dynamic market.</p>
+                 <a href="#contact" class="font-oswald font-bold text-[10px] uppercase tracking-widest mt-2 flex items-center hover:text-black/60 transition-colors">Book Now <svg class="w-3 h-3 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></a>
+            </div>
+
+            <!-- Link Block 4 -->
+            <div>
+                 <svg class="w-8 h-8 mb-6 text-black/40" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z"></path></svg>
+                 <h4 class="font-oswald font-bold text-lg uppercase tracking-widest mb-4">Get In Touch</h4>
+                 <p class="font-montserrat text-[11px] leading-loose text-black/70 mb-4 pr-4">Our dedicated team is ready to assist you with any inquiries regarding buying, selling, or property management.</p>
+                 <a href="#contact" class="font-oswald font-bold text-[10px] uppercase tracking-widest mt-2 flex items-center hover:text-black/60 transition-colors">Contact Us <svg class="w-3 h-3 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Testimonial -->
+    <section class="py-32 bg-black text-center relative">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2832')] opacity-[0.03] bg-cover bg-center grayscale mix-blend-overlay"></div>
+        <div class="max-w-4xl mx-auto px-4 relative z-10 flex flex-col items-center">
+             <div class="w-12 h-12 bg-tan rounded-full flex items-center justify-center mb-10">
+                 <!-- Quote Icon -->
+                 <svg class="w-5 h-5 text-black" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+             </div>
+             <h2 class="text-2xl md:text-3xl lg:text-4xl font-oswald font-bold uppercase tracking-widest leading-[1.6] mb-10 text-white">
+                 "THANK YOU RICKY FORTE AND HIS TEAM FOR THEIR HIGHLY SPECIALISED SUPPORT DURING THE SALE OF OUR MOTHER'S PROPERTY."
+             </h2>
+             <p class="font-montserrat font-bold text-[10px] text-tan uppercase tracking-[0.3em]">
+                 <span class="mr-6 cursor-pointer text-gray-600 hover:text-tan transition-colors text-lg">&lsaquo;</span>
+                 Sarah M. — Vendor
+                 <span class="ml-6 cursor-pointer text-gray-600 hover:text-tan transition-colors text-lg">&rsaquo;</span>
+             </p>
+        </div>
+    </section>
+
+    <!-- Section 7: Footer -->
+    <footer class="bg-[#050505] text-white pt-20 pb-10" id="contact">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Top Footer Flex -->
+            <div class="flex flex-col md:flex-row justify-between items-center mb-16 border-b border-white/10 pb-12">
+                <div class="font-oswald font-bold text-2xl tracking-[0.15em] text-white uppercase flex flex-col leading-none mb-8 md:mb-0">
+                    <span>VICTORIA</span>
+                    <span class="text-[0.35em] tracking-[0.4em] text-tan mt-1">REAL ESTATE CO</span>
+                </div>
+                
+                <!-- Social Links -->
+                <div class="flex space-x-8">
+                    <a href="#" class="text-gray-500 hover:text-tan transition-colors"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg></a>
+                    <a href="#" class="text-gray-500 hover:text-tan transition-colors"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+                    <a href="#" class="text-gray-500 hover:text-tan transition-colors"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+                </div>
+            </div>
+            
+            <!-- Quick Links -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-16">
+                <div>
+                    <h5 class="font-oswald font-bold text-[10px] uppercase tracking-[0.2em] mb-4 text-white">Explore</h5>
+                    <ul class="space-y-3 font-montserrat text-[11px] text-gray-500">
+                        <li><a href="#" class="hover:text-tan transition-colors">For Sale</a></li>
+                        <li><a href="#" class="hover:text-tan transition-colors">For Rent</a></li>
+                        <li><a href="#" class="hover:text-tan transition-colors">Sold</a></li>
+                        <li><a href="#" class="hover:text-tan transition-colors">New Developments</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-oswald font-bold text-[10px] uppercase tracking-[0.2em] mb-4 text-white">Company</h5>
+                    <ul class="space-y-3 font-montserrat text-[11px] text-gray-500">
+                        <li><a href="#" class="hover:text-tan transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-tan transition-colors">Meet The Team</a></li>
+                        <li><a href="#" class="hover:text-tan transition-colors">Careers</a></li>
+                        <li><a href="#" class="hover:text-tan transition-colors">News & Insights</a></li>
+                    </ul>
+                </div>
+                <div class="col-span-2 md:col-span-2">
+                    <h5 class="font-oswald font-bold text-[10px] uppercase tracking-[0.2em] mb-4 text-white">Contact Info</h5>
+                    <ul class="space-y-3 font-montserrat text-[11px] text-gray-500">
+                        <li class="flex items-start">
+                            <span class="text-tan mr-3">&bull;</span>
+                            123 Yarra Street, Geelong VIC 3220
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-tan mr-3">&bull;</span>
+                            hello@victoriarealestate.com.au
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="flex flex-col md:flex-row justify-between items-center text-[9px] text-gray-600 font-montserrat uppercase tracking-[0.2em]">
+                <p>&copy; 2026 Victoria Real Estate Co. All Rights Reserved.</p>
+                <p class="mt-4 md:mt-0">Designed & Developed Privately</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Dynamic Properties -->
+    <script>
+        // Updated Property Data to include beds, baths, cars to match the new dark cards
+        const properties = [
+            { 
+                id: 1, 
+                address: "42 Sunrise Avenue", 
+                suburb: "Geelong", 
+                price: "Contact Agent", 
+                beds: 4, 
+                baths: 2, 
+                cars: 2, 
+                image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=800" 
+            },
+            { 
+                id: 2, 
+                address: "12 Ocean View Drive", 
+                suburb: "Torquay", 
+                price: "$1,850,000", 
+                beds: 5, 
+                baths: 3, 
+                cars: 3, 
+                image: "https://images.unsplash.com/photo-1613490900233-141c5560d75d?q=80&w=800" 
+            },
+            { 
+                id: 3, 
+                address: "108 The Grange", 
+                suburb: "Lara", 
+                price: "$980,000", 
+                beds: 3, 
+                baths: 2, 
+                cars: 2, 
+                image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=800" 
+            }
+        ];
+
+        // Dark Property Card Renderer
+        const createCardHTML = (prop) => {
+            return `
+                <div class="bg-charcoal text-white flex flex-col group cursor-pointer hover:-translate-y-2 transition-transform duration-300 shadow-2xl">
+                    <div class="relative h-64 overflow-hidden bg-black">
+                        <img src="${prop.image}" alt="${prop.address}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100">
+                    </div>
+                    
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="font-oswald font-bold text-2xl uppercase tracking-widest mb-1 truncate text-white">${prop.address}</h3>
+                        <p class="font-montserrat font-light text-[10px] text-gray-400 uppercase tracking-[0.2em] mb-8">${prop.suburb}, VIC</p>
+                        
+                        <div class="flex items-center space-x-6 mb-8 border-b border-white/5 pb-8">
+                            <div class="flex items-center space-x-2">
+                                 <svg class="w-4 h-4 text-tan" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                                 <span class="font-montserrat font-light text-sm">${prop.beds}</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                 <svg class="w-4 h-4 text-tan" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path></svg>
+                                 <span class="font-montserrat font-light text-sm">${prop.baths}</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                 <svg class="w-4 h-4 text-tan" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path></svg>
+                                 <span class="font-montserrat font-light text-sm">${prop.cars}</span>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-auto flex justify-between items-center">
+                            <a href="#" class="font-oswald font-bold text-xs text-tan uppercase tracking-widest flex items-center group-hover:text-white transition-colors">
+                                View Listing
+                                <svg class="w-4 h-4 ml-2 transform group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            `;
+        };
+
+        // Render Initial Grid
+        document.addEventListener('DOMContentLoaded', () => {
+            const container = document.getElementById('listingsGrid');
+            container.innerHTML = properties.map(p => createCardHTML(p)).join('');
+
+            // Sticky Navbar styling on scroll
+            const navbar = document.getElementById('navbar');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('bg-black');
+                    navbar.classList.remove('bg-black/90');
+                } else {
+                    navbar.classList.add('bg-black/90');
+                    navbar.classList.remove('bg-black');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
